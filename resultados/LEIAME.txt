@@ -1,0 +1,8 @@
+Pasta de saída do RampVision.
+
+Ao clicar em "Salvar resultados" na tela de resultado, o programa grava aqui:
+  - relatorio_<data>_<local>.txt  -> dados, cálculos, critérios e sugestões
+  - lateral_<data>_<local>.png    -> vista lateral (corte) da rampa
+  - superior_<data>_<local>.png   -> vista superior (planta) da rampa
+
+Os arquivos podem ser usados no artigo e nos slides da apresentação.

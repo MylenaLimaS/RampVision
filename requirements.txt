@@ -1,0 +1,13 @@
+# Dependências do RampVision (tudo roda localmente; nenhuma chave de API é necessária).
+# Tkinter, math, threading e unittest já vêm com o Python.
+
+# Imagens e exportação PNG (ImageFont.load_default(size=...) exige >= 10.1)
+pillow>=10.1
+
+# Análise de imagens local
+numpy>=1.26
+opencv-python-headless>=4.8      # bordas dos degraus e motor de execução alternativo (cv2.dnn)
+
+# Motor preferido para os modelos ONNX. Ainda não há versão para Python 3.15:
+# nesse caso ele não é instalado e o programa usa automaticamente o OpenCV DNN.
+onnxruntime>=1.17; python_version < "3.15"

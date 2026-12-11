@@ -1,0 +1,16 @@
+Pasta dos modelos de IA locais do RampVision.
+
+Os arquivos .onnx NÃO vêm no zip (são grandes e têm licenças próprias).
+O RampVision os baixa AUTOMATICAMENTE na primeira vez que é aberto com internet
+(ou ao clicar em "Analisar imagem com IA"). Não é preciso fazer nada.
+
+Para usar em um computador sem internet, copie esta pasta com os arquivos já baixados.
+Download pelo terminal (opcional): python ferramentas\baixar_modelos.py
+
+Arquivos esperados:
+  segformer_b0_ade20k.onnx          (~15 MB)  segmentação semântica – obrigatório
+  segformer_b0_ade20k_config.json   (~7 kB)   nomes das 150 classes
+  depth_anything_v2_small.onnx      (~99 MB)  profundidade relativa – recomendado
+  manifesto.json                              origem e SHA-256 registrados no download
+
+Depois do download, a análise funciona sem internet.

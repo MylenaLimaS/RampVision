@@ -1,0 +1,15 @@
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos gerados pelo botão "Salvar resultados"
+resultados/*.txt
+resultados/*.png
+!resultados/LEIAME.txt
+
+# Modelos de IA baixados (grandes; obtidos com ferramentas/baixar_modelos.py)
+modelos/*.onnx
+modelos/*.json
+modelos/*.part
+!modelos/LEIAME.txt
